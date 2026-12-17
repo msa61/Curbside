@@ -126,7 +126,9 @@
   <ItemGroup>
     <Content Include="BundledTextures/*.png" TargetPath="BundledTextures/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
-  <Target Name="DeployWIP" />
+  <!-- DeployWIP comes from the modding toolchain (Mod.targets): after each build it copies the
+       post-processed output to the game's Mods folder. Release scripts that only run
+       PrepareResources;Compile (Build-Local.ps1) never reach it. -->
   <Target Name="YourCustomDeploy" />
   <!-- Icon validation runs even when the UI bundle is reused. -->
   <Target Name="ValidateCurbsideIconSources" BeforeTargets="PrepareResources;CoreCompile"
