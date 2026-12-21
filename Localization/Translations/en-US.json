@@ -527,5 +527,7 @@
   "Hatch setback area": "Hatch setback area",
   "Hatch the part of a parking lane near a junction where traffic lanes cross it, within the parking setback, when a Parking-end hatching upgrade is applied. Visual only. Default on.": "Hatch the part of a parking lane near a junction where traffic lanes cross it, within the parking setback, when a Parking-end hatching upgrade is applied. Visual only. Default on.",
   "Hatch industrial building entrances": "Hatch industrial building entrances",
-  "Hatch the parking space in front of industrial building driveways when a Parking-end hatching upgrade is applied. Requires Remove markings at building entrances. Visual only. Default on.": "Hatch the parking space in front of industrial building driveways when a Parking-end hatching upgrade is applied. Requires Remove markings at building entrances. Visual only. Default on."
+  "Hatch the parking space in front of industrial building driveways when a Parking-end hatching upgrade is applied. Requires Remove markings at building entrances. Visual only. Default on.": "Hatch the parking space in front of industrial building driveways when a Parking-end hatching upgrade is applied. Requires Remove markings at building entrances. Visual only. Default on.",
+  "Default parking bay markings": "Default parking bay markings",
+  "Markings applied to parking bays on every road you build from now on. Choose None to leave new roads unmarked. Existing roads are not changed; the parking tools still override a road. Default: None.": "Markings applied to parking bays on every road you build from now on. Choose None to leave new roads unmarked. Existing roads are not changed; the parking tools still override a road. Default: None."
 }

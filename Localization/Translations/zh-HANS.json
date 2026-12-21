@@ -527,5 +527,7 @@
   "Hatch setback area": "划线退距区域",
   "Hatch the part of a parking lane near a junction where traffic lanes cross it, within the parking setback, when a Parking-end hatching upgrade is applied. Visual only. Default on.": "应用停车结束划线升级时，在停车退距范围内，对路口附近被行车道穿过的那段停车道划线。仅视觉效果。默认开启。",
   "Hatch industrial building entrances": "划线工业建筑入口",
-  "Hatch the parking space in front of industrial building driveways when a Parking-end hatching upgrade is applied. Requires Remove markings at building entrances. Visual only. Default on.": "应用停车结束划线升级时，对工业建筑车道口前的停车空间划线。需要启用“移除建筑入口处的标线”。仅视觉效果。默认开启。"
+  "Hatch the parking space in front of industrial building driveways when a Parking-end hatching upgrade is applied. Requires Remove markings at building entrances. Visual only. Default on.": "应用停车结束划线升级时，对工业建筑车道口前的停车空间划线。需要启用“移除建筑入口处的标线”。仅视觉效果。默认开启。",
+  "Default parking bay markings": "默认停车位标线",
+  "Markings applied to parking bays on every road you build from now on. Choose None to leave new roads unmarked. Existing roads are not changed; the parking tools still override a road. Default: None.": "应用于此后您建造的每条道路上停车位的标线。选择“无”则新道路不加标线。现有道路不会改变；停车工具仍会覆盖道路的设置。默认：无。"
 }

@@ -524,5 +524,7 @@
   "Hatch setback area": "후퇴 구역 해칭",
   "Hatch the part of a parking lane near a junction where traffic lanes cross it, within the parking setback, when a Parking-end hatching upgrade is applied. Visual only. Default on.": "주차 종료 해칭 업그레이드가 적용되면, 주차 후퇴 거리 안에서 교차로 근처에 차로가 가로지르는 주차 차선 부분을 해칭합니다. 시각 전용. 기본값은 켜짐.",
   "Hatch industrial building entrances": "산업 건물 입구 해칭",
-  "Hatch the parking space in front of industrial building driveways when a Parking-end hatching upgrade is applied. Requires Remove markings at building entrances. Visual only. Default on.": "주차 종료 해칭 업그레이드가 적용되면 산업 건물 진입로 앞의 주차 공간을 해칭합니다. '건물 입구의 표시 제거'가 필요합니다. 시각 전용. 기본값은 켜짐."
+  "Hatch the parking space in front of industrial building driveways when a Parking-end hatching upgrade is applied. Requires Remove markings at building entrances. Visual only. Default on.": "주차 종료 해칭 업그레이드가 적용되면 산업 건물 진입로 앞의 주차 공간을 해칭합니다. '건물 입구의 표시 제거'가 필요합니다. 시각 전용. 기본값은 켜짐.",
+  "Default parking bay markings": "기본 주차 구획 표시",
+  "Markings applied to parking bays on every road you build from now on. Choose None to leave new roads unmarked. Existing roads are not changed; the parking tools still override a road. Default: None.": "앞으로 건설하는 모든 도로의 주차 구획에 적용되는 표시입니다. 없음을 선택하면 새 도로에 표시가 없습니다. 기존 도로는 변경되지 않으며, 주차 도구는 여전히 도로 설정을 덮어씁니다. 기본값: 없음."
 }

@@ -265,6 +265,9 @@ namespace MedianGrassReplacement
 
             updateSystem.UpdateAfter<FixedParkingSystem, Game.Net.SecondaryLaneReferencesSystem>(SystemUpdatePhase.Modification5);
 
+            // Default parking bay markings for newly built roads; before FixedParkingSystem so it sees them this frame.
+            updateSystem.UpdateBefore<DefaultParkingBaySystem, FixedParkingSystem>(SystemUpdatePhase.Modification5);
+
             updateSystem.UpdateAfter<CurbLineEmissionSystem, FixedParkingSystem>(SystemUpdatePhase.Modification5);
 
             updateSystem.UpdateBefore<StreetLightingSystem,Game.Rendering.PreCullingSystem>(SystemUpdatePhase.PreCulling);

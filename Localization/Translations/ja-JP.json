@@ -524,5 +524,7 @@
   "Hatch setback area": "後退エリアをハッチング",
   "Hatch the part of a parking lane near a junction where traffic lanes cross it, within the parking setback, when a Parking-end hatching upgrade is applied. Visual only. Default on.": "駐車場終端のハッチングアップグレードを適用する際、交差点付近で走行車線が横切る駐車レーンの部分を、駐車後退距離の範囲内でハッチングします。視覚的な効果のみ。デフォルトではオン。",
   "Hatch industrial building entrances": "工業ビルの入り口をハッチング",
-  "Hatch the parking space in front of industrial building driveways when a Parking-end hatching upgrade is applied. Requires Remove markings at building entrances. Visual only. Default on.": "駐車場終端のハッチングアップグレードを適用する際、工業ビルの進入路の前の駐車スペースをハッチングします。「建物の入り口の表示を削除」が必要です。視覚的な効果のみ。デフォルトではオン。"
+  "Hatch the parking space in front of industrial building driveways when a Parking-end hatching upgrade is applied. Requires Remove markings at building entrances. Visual only. Default on.": "駐車場終端のハッチングアップグレードを適用する際、工業ビルの進入路の前の駐車スペースをハッチングします。「建物の入り口の表示を削除」が必要です。視覚的な効果のみ。デフォルトではオン。",
+  "Default parking bay markings": "駐車ベイの既定の表示",
+  "Markings applied to parking bays on every road you build from now on. Choose None to leave new roads unmarked. Existing roads are not changed; the parking tools still override a road. Default: None.": "今後建設するすべての道路の駐車ベイに適用される表示です。「なし」を選ぶと新しい道路には表示が付きません。既存の道路は変更されません。駐車ツールは引き続き道路の設定を上書きします。デフォルト: なし。"
 }
